@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,,pass,,check reports/after: không có flag enum/state trùng; normalize 0 issue (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,,pass,,độ khép mí khớp ngưỡng open/half/closed (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c1,,pass,,"đoạn bị che ghi occluded/unknown, không đoán (reviewer xem trên CVAT)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,clips.csv modality=synthetic_rgb (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,,fail,EVENT_DURATION-dbdca4c13e,f0–4 event chạm đầu clip 5 frame thiếu review_reason=partial_event (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,,pass,,face box + 7 skeleton cùng group_id=1 ở 3 ảnh; 50 ID đủ (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1,,pass,,face box đúng khuôn mặt tài xế; quyền dữ liệu theo clips.csv (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,events.csv: mọi event nằm trong 0–479 (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,,pass,,"event đủ ngưỡng: eyes_closed 17 frame, phone 30, yawn 30; event ngắn chỉ ở biên clip (pending) (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,,pass,,"so bản r2 (qc/agreement.json): start_err 0, end_err ≤ 1 frame (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,,pass,,"so bản r2: TP 2, FP 0, FN 0 (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,"check không báo event chồng cùng loại; export đã Save, normalize 0 issue (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,,fail,EVENT_DURATION-dbdca4c13e,f0–4 thiếu partial_event; f466–479 đúng (false_positive) (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,events.csv khớp states.csv; guideline_version dms-lab-v1.1; manifest sha khớp (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,,face box + 7 skeleton cùng group_id=1; 50 ID đủ (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1r,,pass,,face box đúng khuôn mặt tài xế; quyền dữ liệu theo clips.csv (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,check reports/after: không có flag enum/state trùng; normalize 0 issue (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,,pass,,độ khép mí khớp ngưỡng open/half/closed (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c2,,pass,,"đoạn bị che ghi occluded/unknown, không đoán (reviewer xem trên CVAT)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,,pass,,"clips.csv modality=simulated_gray, không ghi là NIR (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,11 frame mouth/gaze unknown đều có review_reason; check không báo UNKNOWN_NO_REASON (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,,fail,BAD_GROUP-3a40a16009;BAD_GROUP-a739534a2f;BAD_GROUP-3d2fb3c03b,"f120, f216, f261: 7 skeleton không có group_id (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2,,fail,BAD_GROUP-3d2fb3c03b,"f261 không có face box role=driver, face_uid=g03-c2-drv; quyền dữ liệu perm-synth-0001 ok (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,events.csv: mọi event nằm trong 0–479 (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,"event đủ ngưỡng: eyes_closed 17 frame, phone 30, yawn 30; event ngắn chỉ ở biên clip (pending) (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,,pass,,"biên event đúng (start true, end+1 false) trong 3 frame (reviewer xem trên CVAT)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,,pass,,không thấy event thiếu hoặc thừa (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,"check không báo event chồng cùng loại; export đã Save, normalize 0 issue (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,,pass,,unknown có review_reason; không có event chạm biên (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,events.csv khớp states.csv; guideline_version dms-lab-v1.1; manifest sha khớp (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,,fail,BAD_GROUP-b49e41ad68,7 skeleton không có group_id (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2r,,fail,BAD_GROUP-b49e41ad68,không có face box role=driver; quyền lapa-licence-teaching ok (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c3,,pass,,check reports/after: không có flag enum/state trùng; normalize 0 issue (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,,pass,,độ khép mí khớp ngưỡng open/half/closed (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c3,,pass,,"đoạn bị che ghi occluded/unknown, không đoán (reviewer xem trên CVAT)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,,pass,,clips.csv modality=synthetic_rgb (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,,fail,UNKNOWN_NO_REASON-3fc1a8b91a;UNKNOWN_NO_REASON-c13b698ae4,"f180 eye occluded, f296 mouth occluded nhưng review_reason=none (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3,,fail,BAD_GROUP-e27de02bb4;BAD_GROUP-3414ffdec5;BAD_GROUP-7c3977abd7,"f178, f233, f319: 7 skeleton không có group_id (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3,,pass,,face box đúng khuôn mặt tài xế; quyền dữ liệu theo clips.csv (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,,pass,,events.csv: mọi event nằm trong 0–479 (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,,pass,,"event đủ ngưỡng: eyes_closed 17 frame, phone 30, yawn 30; event ngắn chỉ ở biên clip (pending) (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c3,,pass,,"biên event đúng (start true, end+1 false) trong 3 frame (reviewer xem trên CVAT)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,,pass,,không thấy event thiếu hoặc thừa (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,,pass,,"check không báo event chồng cùng loại; export đã Save, normalize 0 issue (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,,fail,UNKNOWN_NO_REASON-3fc1a8b91a;UNKNOWN_NO_REASON-c13b698ae4,"eyes_closed_event, yawn_event unknown không có review_reason (kiểm trên dữ liệu export/report)",leducthanh26012003,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c3,,pass,,events.csv khớp states.csv; guideline_version dms-lab-v1.1; manifest sha khớp (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3r,,fail,BAD_GROUP-a3e8a36884,7 skeleton không có group_id (kiểm trên dữ liệu export/report),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3r,,pass,,vị trí điểm và hình dạng cụm khớp khuôn mặt (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3r,,pass,,face box đúng khuôn mặt tài xế; quyền dữ liệu theo clips.csv (reviewer xem trên CVAT),leducthanh26012003,2026-12-07,1cd8a9d3deb2

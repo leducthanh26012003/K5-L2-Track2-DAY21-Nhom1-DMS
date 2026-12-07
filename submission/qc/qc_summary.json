@@ -1,0 +1,48 @@
+{
+  "before": {
+    "decision": "Rework (batch)",
+    "reasons": [
+      "systemic error found: A_landmark_points"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 27,
+        "rate": 0.01875
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 400,
+        "rate": 0.6666666666666666
+      },
+      "B_events": {
+        "n": 6,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "after": {
+    "decision": "Rework (batch)",
+    "reasons": [
+      "systemic error found: A_landmark_points"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 27,
+        "rate": 0.01875
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 400,
+        "rate": 0.6666666666666666
+      },
+      "B_events": {
+        "n": 6,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    }
+  }
+}
